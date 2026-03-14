@@ -1,0 +1,6 @@
+# .gitignore
+*.csv
+*.zip
+DataSet.csv
+/job_scam/
+Downloads/
